@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Looking for a reliable GST consultant near you? Smart Tax in New Delhi offers professional GST registration, income tax filing, and accounting services for startups and small businesses.">
+    <meta name="keywords" content="GST services in Badarpur, Income tax filing in Delhi, GST consultant near me, Accounting services in New Delhi, Smart Tax, Business Consultancy">
+    <title>Smart Tax | Expert GST & Income Tax Consultants in Badarpur, Delhi</title>
+    <style>
+        /* Color Variables */
+        :root {
+            --primary-green: #2e7d32;
+            --secondary-orange: #f57c00;
+            --light-bg: #f9fbf9;
+            --dark-text: #333333;
+            --white: #ffffff;
+        }
+
+        /* Global Styles */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { color: var(--dark-text); background-color: var(--light-bg); line-height: 1.6; }
+        a { text-decoration: none; color: inherit; }
+        .container { width: 90%; max-width: 1200px; margin: auto; }
+        .btn { padding: 12px 24px; border-radius: 5px; font-weight: bold; cursor: pointer; border: none; transition: 0.3s; display: inline-block; }
+        .btn-primary { background-color: var(--primary-green); color: var(--white); }
+        .btn-primary:hover { background-color: #1b5e20; }
+        .btn-secondary { background-color: var(--secondary-orange); color: var(--white); }
+        .btn-secondary:hover { background-color: #e65100; }
+        section { padding: 80px 0; }
+        .section-title { text-align: center; font-size: 2.5rem; color: var(--primary-green); margin-bottom: 40px; }
+
+        /* Navigation */
+        header { background-color: var(--white); box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; padding: 20px 0; }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; width: 90%; max-width: 1200px; margin: auto; }
+        .logo { font-size: 1.8rem; font-weight: bold; color: var(--primary-green); }
+        .logo span { color: var(--secondary-orange); }
+        .nav-links a { margin-left: 20px; font-weight: 500; }
+        .nav-links a:hover { color: var(--primary-green); }
+
+        /* Hero Section */
+        .hero { background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80'); background-size: cover; background-position: center; padding: 100px 0; text-align: center; border-bottom: 5px solid var(--primary-green); }
+        .hero h1 { font-size: 3.5rem; color: var(--dark-text); margin-bottom: 20px; }
+        .hero p { font-size: 1.2rem; margin-bottom: 30px; max-width: 700px; margin-left: auto; margin-right: auto; color: #555; }
+        .hero .btn { margin: 10px; }
+
+        /* About Section */
+        .about { background-color: var(--white); text-align: center; }
+        .about p { max-width: 800px; margin: auto; font-size: 1.1rem; }
+
+        /* Services Section */
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .service-card { background: var(--white); padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); text-align: center; border-bottom: 4px solid transparent; transition: 0.3s; }
+        .service-card:hover { border-bottom: 4px solid var(--secondary-orange); transform: translateY(-5px); }
+        .service-icon { font-size: 3rem; margin-bottom: 15px; }
+        .service-card h3 { color: var(--primary-green); margin-bottom: 10px; }
+
+        /* Why Choose Us */
+        .why-us { background-color: var(--primary-green); color: var(--white); }
+        .why-us .section-title { color: var(--white); }
+        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; text-align: center; }
+        .feature { background: rgba(255,255,255,0.1); padding: 20px; border-radius: 8px; }
+        .feature h4 { font-size: 1.2rem; margin-bottom: 10px; color: var(--secondary-orange); }
+
+        /* Testimonials */
+        .testimonials { background-color: var(--white); }
+        .testimonial-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .review { background: var(--light-bg); padding: 30px; border-left: 5px solid var(--secondary-orange); border-radius: 5px; font-style: italic; }
+
+        /* Contact Section */
+        .contact { display: flex; flex-wrap: wrap; gap: 40px; }
+        .contact-info, .contact-form { flex: 1; min-width: 300px; }
+        .contact-info p { margin-bottom: 15px; font-size: 1.1rem; }
+        .contact-form input, .contact-form textarea { width: 100%; padding: 12px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 5px; }
+        
+        /* Footer */
+        footer { background-color: var(--dark-text); color: var(--white); text-align: center; padding: 20px; }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .nav-links { display: none; /* Add a hamburger menu here for production */ }
+            .hero h1 { font-size: 2.5rem; }
+            .contact { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">Smart<span>Tax</span></div>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <a href="tel:+919971603846" class="btn btn-primary">Call Now</a>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Your Trusted Tax & Business Partner</h1>
+            <p><strong>All in One Business Solution.</strong> We provide reliable tax, accounting, and consulting services for individuals, startups, and small businesses to help you grow with peace of mind.</p>
+            <a href="tel:+919971603846" class="btn btn-secondary">Call Now</a>
+            <a href="#contact" class="btn btn-primary">Book Consultation</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Smart Tax</h2>
+            <p>Smart Tax is a premier tax and financial services firm based in New Delhi. We bring years of expertise in tax consulting, GST services, and robust accounting support directly to your business. Whether you are an individual needing income tax filing or a growing startup seeking comprehensive business consultancy, we are dedicated to ensuring your financial compliance and success.</p>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">📋</div>
+                    <h3>GST Registration</h3>
+                    <p>Hassle-free and legally compliant GST registration for your new or existing business.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>GST Return Filing</h3>
+                    <p>Timely and accurate GST return filings to keep you clear of penalties.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💼</div>
+                    <h3>Income Tax Return</h3>
+                    <p>Expert ITR filing services optimized for maximum returns and strict legal compliance.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📒</div>
+                    <h3>Accounting Services</h3>
+                    <p>Professional bookkeeping and accounting to keep your financials organized and transparent.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🤝</div>
+                    <h3>Small Business Consultancy</h3>
+                    <p>Strategic financial guidance tailored to help small businesses and startups scale effectively.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚀</div>
+                    <h3>Digital Marketing</h3>
+                    <p>Growth-focused digital marketing solutions to increase your online presence and sales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-us">
+        <div class="container">
+            <h2 class="section-title">Why Choose Us?</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <h4>Experienced Consultants</h4>
+                    <p>Deep knowledge of Indian tax laws and business finance.</p>
+                </div>
+                <div class="feature">
+                    <h4>Fast Service</h4>
+                    <p>Quick turnaround times so your business never stalls.</p>
+                </div>
+                <div class="feature">
+                    <h4>Affordable Pricing</h4>
+                    <p>Transparent and highly competitive pricing models.</p>
+                </div>
+                <div class="feature">
+                    <h4>Trusted Locally</h4>
+                    <p>Proudly supporting businesses across Delhi and beyond.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Client Testimonials</h2>
+            <div class="testimonial-grid">
+                <div class="review">
+                    <p>"Smart Tax made my GST registration incredibly smooth. Their team is knowledgeable and highly responsive. Highly recommend for startups!"</p>
+                    <br><strong>- Rahul K., Small Business Owner</strong>
+                </div>
+                <div class="review">
+                    <p>"I have been using their accounting and ITR filing services for 3 years. Very professional and transparent. A true all-in-one solution."</p>
+                    <br><strong>- Priya M., Freelancer</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <br>
+                    <p><strong>📍 Address:</strong><br>D-15/C Main Ismailpur Road,<br>Jaitpur Extension Part 1, Badarpur,<br>New Delhi, Delhi 110044, India</p>
+                    <p><strong>📞 Phone:</strong> <a href="tel:+919971603846">+91 9971603846</a></p>
+                    <br>
+                    <div style="width: 100%; height: 250px; background-color: #eee; display: flex; align-items: center; justify-content: center; border-radius: 5px;">
+                        <em>[Embed Google Map Here]</em>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Book a Consultation</h3>
+                    <br>
+                    <form action="#" method="POST">
+                        <input type="text" name="name" placeholder="Your Full Name" required>
+                        <input type="email" name="email" placeholder="Your Email Address" required>
+                        <input type="tel" name="phone" placeholder="Your Phone Number" required>
+                        <textarea name="message" rows="5" placeholder="How can we help you?" required></textarea>
+                        <button type="submit" class="btn btn-secondary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Smart Tax. All Rights Reserved. | All in One Business Solution</p>
+        </div>
+    </footer>
+
+</body>
+</html>
